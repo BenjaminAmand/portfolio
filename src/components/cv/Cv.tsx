@@ -6,7 +6,7 @@ function CV() {
           <div className="relative group shrink-0">
             <div className="absolute -inset-1 bg-linear-to-r from-blue-600 to-cyan-500 rounded-full blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
             <img 
-              src="/photo.jpg" 
+              src="./photo.jpg" 
               className="relative w-48 h-48 object-cover rounded-full border-4 border-white dark:border-slate-800 shadow-2xl" 
               alt="Benjamin AMAND"
             />

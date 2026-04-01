@@ -28,7 +28,7 @@ function Home() {
           <div className="relative group">
             <div className="absolute -inset-1 bg-linear-to-r from-blue-600 to-cyan-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
             <img 
-              src="/photo.jpg" 
+              src="./photo.jpg" 
               className="relative w-64 h-64 md:w-80 md:h-80 object-cover rounded-2xl shadow-2xl transform transition duration-500 hover:scale-[1.02]" 
               alt="Benjamin Amand"
             />
